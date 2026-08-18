@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nestor Martinez — Desarrollador de Software</title>
+  <meta name="description" content="Portfolio de Nestor Martinez, desarrollador de software en Argentina.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">Nestor Martinez</a>
+
+      <nav class="navbar__nav" aria-label="Navegación principal">
+        <a href="#proyectos" class="navbar__link">Proyectos</a>
+        <a href="#sobre-mi" class="navbar__link">Sobre mí</a>
+        <a href="#contacto" class="navbar__link">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary btn--small navbar__cta">Hablemos</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMobile">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="navbar__mobile" id="navMobile" aria-label="Navegación móvil">
+      <a href="#proyectos" class="navbar__link">Proyectos</a>
+      <a href="#sobre-mi" class="navbar__link">Sobre mí</a>
+      <a href="#contacto" class="navbar__link">Contacto</a>
+      <a href="#contacto" class="btn btn--primary btn--small">Hablemos</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <span class="hero__year" aria-hidden="true">Portfolio / 2026</span>
+
+      <div class="hero__content reveal">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Disponible para proyectos freelance — Argentina
+        </p>
+
+        <h1 class="hero__title">Nestor Martinez</h1>
+
+        <p class="hero__description">
+          Diseño y desarrollo aplicaciones web modernas, rápidas y enfocadas en la experiencia del usuario.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="https://github.com/nestormartinez" class="btn btn--outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="proyectos">
+      <h2 class="section-title reveal">Proyectos destacados</h2>
+
+      <article class="project reveal">
+        <div class="project__media">
+          <img
+            src="assets/images/nesstats.webp"
+            alt="Captura de la plataforma NESSTATS mostrando estadísticas de fútbol"
+            class="project__image"
+            loading="lazy"
+            width="1200"
+            height="800"
+          >
+        </div>
+
+        <div class="project__content">
+          <p class="project__label">01 / NESSTATS <span class="project__year">2026</span></p>
+          <p class="project__description">
+            Plataforma web de resultados, estadísticas y competiciones de fútbol, diseñada para consultar información deportiva de forma rápida y clara.
+          </p>
+          <span class="project__stack">Stack del proyecto</span>
+          <div class="project__actions">
+            <a href="#" class="project__link project__link--primary">Ver proyecto →</a>
+            <a href="#" class="project__link">Ver código</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--reverse reveal">
+        <div class="project__media">
+          <img
+            src="assets/images/study-engine.webp"
+            alt="Captura de la plataforma Study Engine mostrando el progreso del estudiante"
+            class="project__image"
+            loading="lazy"
+            width="1200"
+            height="800"
+          >
+        </div>
+
+        <div class="project__content">
+          <p class="project__label">02 / STUDY ENGINE</p>
+          <p class="project__description">
+            Plataforma educativa enfocada en mejorar la experiencia de aprendizaje, la organización y el seguimiento del progreso del estudiante.
+          </p>
+          <span class="project__stack">Stack del proyecto</span>
+          <div class="project__actions">
+            <a href="#" class="project__link project__link--primary">Ver proyecto →</a>
+            <a href="#" class="project__link">Ver código</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about" id="sobre-mi">
+      <div class="about__bio reveal">
+        <h2 class="section-title">Sobre mí</h2>
+        <p>
+          Soy estudiante de Desarrollo de Software y estoy enfocando mi formación en desarrollo web. Me interesa construir aplicaciones que combinen una buena experiencia de usuario con código claro y mantenible.
+        </p>
+        <p>
+          Actualmente desarrollo proyectos propios mientras continúo profundizando mis conocimientos en programación y tecnologías web.
+        </p>
+      </div>
+
+      <div class="about__tech reveal">
+        <p class="about__tech-title">Tecnologías</p>
+
+        <div class="tech-group">
+          <p class="tech-group__label">Frontend</p>
+          <p class="tech-group__items">HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group__label">Programación</p>
+          <p class="tech-group__items">Python, C </p>
+        </div>
+
+        <div class="tech-group">
+          <p class="tech-group__label">Herramientas</p>
+          <p class="tech-group__items">Git, GitHub, Figma</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2 class="contact__title reveal">Let's build something.</h2>
+
+      <div class="contact__links reveal">
+        <a href="mailto:nestor.martinez@example.com" class="contact__link">Email</a>
+        <a href="https://github.com/nestormartinez" class="contact__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/nestormartinez" class="contact__link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer__copy">© 2026 Nestor Martínez.</span></p>
+    <div class="footer__links">
+      <a href="https://linkedin.com/in/nestormartinez" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/nestormartinez" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="assets/cv-nestor-martinez.pdf" target="_blank" rel="noopener noreferrer">Ver CV</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
